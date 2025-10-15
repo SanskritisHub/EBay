@@ -1,0 +1,68 @@
+﻿{
+  "Serilog": {
+    "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.MSSqlServer" ],
+    "MinimumLevel": "Warning",
+    "WriteTo": [
+      { "Name": "Console" },
+      {
+        "Name": "File",
+        "Args": {
+          "path": "\\Logs\\serilog.txt",
+          "rollingInterval": "Day",
+          "rollOnFileSizeLimit": "true",
+          "fileSizeLimitBytes": "5242880",
+          "shared": "false",
+          "buffered": "true",
+          "outputTemplate": "[{Timestamp:HH:mm:ss} {CorrelationId} {Level:u3}] {Message:lj}{NewLine}{Exception}]"
+        }
+      },
+      {
+        "Name": "MSSqlServer",
+        "Args": {
+          "connectionString": "user id=vds;password=Cz5cMHVcD88n4DKE;Initial Catalog=VICDataService_Dev;Data Source=dsm-bts-004",
+          "schemaName": "dbo",
+          "tableName": "ErrorLog",
+          "autoCreateSqlTable": false,
+          "restrictedToMinimumLevel": "Error",
+          "batchPostingLimit": 100,
+          "period": "0.00:00:30",
+          "columnOptionsSection": {
+            "disableTriggers": true,
+            "clusteredColumnstoreIndex": false,
+            "primaryKeyColumnName": "ErrorLogId",
+            "removeStandardColumns": [ "Id" ],
+            "message": { "columnName": "ErrorMessage" }
+          }
+        }
+      }
+      //},
+      //{
+      //  "Name": "AzureBlobStorage",
+      //  "Args": {
+      //    "connectionString": "DefaultEndpointsProtocol=https;AccountName=<accountname placeholder>;AccountKey=<key placeholder>;EndpointSuffix=core.windows.net",
+      //    "storageContainerName": "gccontainer",
+      //    "storageFileName": "Bloblogs.txt",
+      //    "outputTemplate": "[{Timestamp:HH:mm:ss} {CorrelationId} {Level:u3}] {Message:lj}{NewLine}{Exception}]"
+      //  }
+      //}
+    ],
+    "Enrich": [ "FromLogContext", "WithMachineName", "WithThreadId" ],
+    "Destructure": [
+      {
+        "Name": "ToMaximumDepth",
+        "Args": { "maximumDestructuringDepth": 4 }
+      },
+      {
+        "Name": "ToMaximumStringLength",
+        "Args": { "maximumStringLength": 512 }
+      },
+      {
+        "Name": "ToMaximumCollectionCount",
+        "Args": { "maximumCollectionCount": 10 }
+      }
+    ],
+    "Properties": {
+      "Application": "GComm.VDS"
+    }
+  }
+}

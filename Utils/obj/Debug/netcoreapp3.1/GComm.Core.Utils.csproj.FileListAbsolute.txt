@@ -1,0 +1,20 @@
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.deps.json
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.pdb
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.csproj.AssemblyReference.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.GeneratedMSBuildEditorConfig.editorconfig
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.AssemblyInfoInputs.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.AssemblyInfo.cs
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.csproj.CoreCompileInputs.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.pdb
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.deps.json
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\bin\Debug\netcoreapp3.1\GComm.Core.Utils.pdb
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.AssemblyInfo.cs
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\Users\User\Downloads\NotificationsApi (1)\Utils\obj\Debug\netcoreapp3.1\GComm.Core.Utils.pdb

@@ -1,0 +1,16 @@
+﻿name: ebay-config
+api.sandbox.ebay.com_Warren:
+    appid: GCommerc-WarrenDi-SBX-2c51f635b-b276ba8d
+    certid: SBX-c51f635bc0bb-778e-4cef-99c4-0c0f
+    devid: 4fd387c4-cd10-4fc8-b7dc-907e79f43d71
+    redirecturi: https://999bfd998242.ngrok.io/Auth?success=1
+api.ebay.com_Warren:
+    appid: GCommerc-WarrenDi-PRD-e24141950-effa1cd8
+    certid: PRD-24141950839d-2ffc-44fb-898f-66a4
+    devid: 4fd387c4-cd10-4fc8-b7dc-907e79f43d71
+    redirecturi: https://999bfd998242.ngrok.io/Auth?success=1
+api.ebay.com_ArnoldOil:
+    appid: GCommerc-ArnoldOi-PRD-e24141950-effa1cd8
+    certid: PRD-24141950839d-2ffc-44fb-898f-66a4
+    devid: 4fd387c4-cd10-4fc8-b7dc-907e79f43d71
+    redirecturi: https://999bfd998242.ngrok.io/Auth?success=1

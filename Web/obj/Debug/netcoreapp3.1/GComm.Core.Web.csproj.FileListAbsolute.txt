@@ -1,0 +1,26 @@
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.deps.json
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.dll
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.pdb
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\bin\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\bin\Debug\netcoreapp3.1\GComm.Core.Utils.pdb
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.csproj.AssemblyReference.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.AssemblyInfoInputs.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.AssemblyInfo.cs
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.csproj.CoreCompileInputs.cache
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Co.82EA1156.Up2Date
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.dll
+C:\SPSRupeshWork\DotNet\FM\EbayNotificationAPI\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.pdb
+C:\Users\User\Downloads\NotificationsApi (1)\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.deps.json
+C:\Users\User\Downloads\NotificationsApi (1)\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.dll
+C:\Users\User\Downloads\NotificationsApi (1)\Web\bin\Debug\netcoreapp3.1\GComm.Core.Web.pdb
+C:\Users\User\Downloads\NotificationsApi (1)\Web\bin\Debug\netcoreapp3.1\GComm.Core.Utils.dll
+C:\Users\User\Downloads\NotificationsApi (1)\Web\bin\Debug\netcoreapp3.1\GComm.Core.Utils.pdb
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.AssemblyInfo.cs
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Co.82EA1156.Up2Date
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.dll
+C:\Users\User\Downloads\NotificationsApi (1)\Web\obj\Debug\netcoreapp3.1\GComm.Core.Web.pdb
